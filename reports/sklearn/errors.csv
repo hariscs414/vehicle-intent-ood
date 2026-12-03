@@ -1,0 +1,140 @@
+clean,true,pred,conf,reason,kind
+i have a small car,affirmative,affirmative,0.691,low_confidence,in_domain
+yeah so i have a kia sportage as of now,affirmative,affirmative,0.719,uncertain_confirm,in_domain
+i have a van to be honest,affirmative,affirmative,0.641,low_confidence,in_domain
+let me think i have a old truck,affirmative,affirmative,0.661,low_confidence,in_domain
+i have a chevy silverado right now,affirmative,affirmative,0.834,uncertain_confirm,in_domain
+i have a hatchback right now,affirmative,affirmative,0.733,uncertain_confirm,in_domain
+actually i have a hatchback,affirmative,affirmative,0.816,uncertain_confirm,in_domain
+i have a camry please,affirmative,affirmative,0.811,uncertain_confirm,in_domain
+i have a old truck,affirmative,affirmative,0.722,uncertain_confirm,in_domain
+i have a suv,affirmative,affirmative,0.852,uncertain_confirm,in_domain
+actually i have a suv right now,affirmative,affirmative,0.734,uncertain_confirm,in_domain
+i have a pickup truck,affirmative,affirmative,0.837,uncertain_confirm,in_domain
+i have a kia sportage sorry,affirmative,affirmative,0.613,low_confidence,in_domain
+well i have a station wagon sorry,affirmative,affirmative,0.846,uncertain_confirm,in_domain
+yeah so i have a jeep,affirmative,affirmative,0.928,uncertain_confirm,in_domain
+i have a suv thanks,affirmative,affirmative,0.835,uncertain_confirm,in_domain
+let me think i have a hyundai elantra,affirmative,affirmative,0.784,uncertain_confirm,in_domain
+i have a suv to be honest,affirmative,affirmative,0.68,low_confidence,in_domain
+i have a minivan,affirmative,affirmative,0.747,uncertain_confirm,in_domain
+actually i have a van you know,affirmative,affirmative,0.758,uncertain_confirm,in_domain
+yes it's a suv as of now,affirmative,affirmative,0.862,uncertain_confirm,in_domain
+yes it's a old truck you know,affirmative,affirmative,0.798,uncertain_confirm,in_domain
+i mean yes it's a nissan sunny you know,affirmative,affirmative,0.884,uncertain_confirm,in_domain
+yes it's a minivan i guess,affirmative,affirmative,0.906,uncertain_confirm,in_domain
+yes it's a ford f150 sorry,affirmative,affirmative,0.909,uncertain_confirm,in_domain
+yes it's a pickup truck i guess,affirmative,affirmative,0.926,uncertain_confirm,in_domain
+i mean yes it's a station wagon right now,affirmative,affirmative,0.93,uncertain_confirm,in_domain
+yes it's a suzuki alto sorry,affirmative,affirmative,0.894,uncertain_confirm,in_domain
+yeah so yes it's a camry you know,affirmative,affirmative,0.911,uncertain_confirm,in_domain
+yes it's a suzuki alto,affirmative,affirmative,0.936,uncertain_confirm,in_domain
+yes it's a small car,affirmative,affirmative,0.89,uncertain_confirm,in_domain
+let me think yes it's a minivan right now,affirmative,affirmative,0.843,uncertain_confirm,in_domain
+my old truck is in the garage,affirmative,out_of_domain,0.493,ood_class,in_domain
+i mean my chevy silverado is in the garage as of now,affirmative,affirmative,0.654,ood_probability,in_domain
+well my bmw is in the garage,affirmative,out_of_domain,0.464,ood_class,in_domain
+my small car is in the garage please,affirmative,negative,0.393,ood_probability,in_domain
+my bmw is in the garage right now,affirmative,negative,0.343,ood_probability,in_domain
+well my tesla is in the garage right now,affirmative,affirmative,0.427,ood_probability,in_domain
+my suzuki alto is in the garage sorry,affirmative,affirmative,0.407,ood_probability,in_domain
+my toyota corolla is in the garage,affirmative,affirmative,0.423,ood_probability,in_domain
+my tesla is in the garage please,affirmative,affirmative,0.361,ood_probability,in_domain
+my suzuki alto is in the garage right now,affirmative,affirmative,0.418,ood_probability,in_domain
+my hyundai elantra is in the garage i guess,affirmative,affirmative,0.435,ood_probability,in_domain
+okay my old truck is in the garage you know,affirmative,out_of_domain,0.356,ood_class,in_domain
+my nissan sunny is in the garage please,affirmative,affirmative,0.402,ood_probability,in_domain
+my minivan is in the garage,affirmative,out_of_domain,0.38,ood_class,in_domain
+i mean my camry is in the garage,affirmative,affirmative,0.465,ood_probability,in_domain
+actually my volkswagen golf is in the garage as of now,affirmative,affirmative,0.67,ood_probability,in_domain
+my van is in the garage please,affirmative,out_of_domain,0.468,ood_class,in_domain
+my ford f150 is in the garage thanks,affirmative,affirmative,0.463,ood_probability,in_domain
+my station wagon is in the garage,affirmative,affirmative,0.467,ood_probability,in_domain
+so my old truck is in the garage,affirmative,out_of_domain,0.453,ood_class,in_domain
+that's right i have a tesla i guess,affirmative,affirmative,0.39,ood_probability,in_domain
+i mean that's right i have a volkswagen golf you know,affirmative,affirmative,0.782,ood_probability,in_domain
+that's right i have a volkswagen golf please,affirmative,affirmative,0.716,ood_probability,in_domain
+that's right i have a hyundai elantra,affirmative,affirmative,0.509,ood_probability,in_domain
+that's right i have a suv,affirmative,out_of_domain,0.373,ood_class,in_domain
+yeah so that's right i have a volkswagen golf right now,affirmative,affirmative,0.776,uncertain_confirm,in_domain
+that's right i have a sedan,affirmative,negative,0.398,ood_probability,in_domain
+that's right i have a toyota corolla right now,affirmative,affirmative,0.455,ood_probability,in_domain
+yeah so that's right i have a jeep to be honest,affirmative,affirmative,0.626,low_confidence,in_domain
+that's right i have a hatchback,affirmative,affirmative,0.403,ood_probability,in_domain
+that's right i have a minivan please,affirmative,negative,0.448,ood_probability,in_domain
+that's right i have a old truck as of now,affirmative,negative,0.546,ood_probability,in_domain
+i mean that's right i have a family car,affirmative,affirmative,0.69,ood_probability,in_domain
+that's right i have a volkswagen golf thanks,affirmative,affirmative,0.74,ood_probability,in_domain
+that's right i have a minivan as of now,affirmative,negative,0.531,ood_probability,in_domain
+that's right i have a van to be honest,affirmative,negative,0.398,ood_probability,in_domain
+that's right i have a family car,affirmative,affirmative,0.574,ood_probability,in_domain
+that's right i have a hyundai elantra as of now,affirmative,affirmative,0.493,ood_probability,in_domain
+yeah so that's right i have a tesla to be honest,affirmative,affirmative,0.616,low_confidence,in_domain
+that's right i have a toyota corolla,affirmative,affirmative,0.554,ood_probability,in_domain
+yep that is my old truck in the driveway right now,affirmative,affirmative,0.932,uncertain_confirm,in_domain
+yep that is my jeep in the driveway you know,affirmative,affirmative,0.913,uncertain_confirm,in_domain
+well yep that is my jeep in the driveway to be honest,affirmative,affirmative,0.93,uncertain_confirm,in_domain
+yep that is my old truck in the driveway,affirmative,affirmative,0.928,uncertain_confirm,in_domain
+yep that is my van in the driveway as of now,affirmative,affirmative,0.931,uncertain_confirm,in_domain
+i sold my car last month right now,negative,negative,0.9,uncertain_confirm,in_domain
+yeah so i sold my car last month i guess,negative,negative,0.828,uncertain_confirm,in_domain
+i sold my car last month i guess,negative,negative,0.837,ood_probability,in_domain
+actually i sold my car last month please,negative,negative,0.799,uncertain_confirm,in_domain
+actually i sold my car last month i guess,negative,negative,0.762,ood_probability,in_domain
+yeah i sold my car last month i guess,negative,negative,0.721,uncertain_confirm,in_domain
+i rent a pickup truck when i need one thanks,negative,out_of_domain,0.501,ood_class,in_domain
+okay i rent a family car when i need one thanks,negative,negative,0.34,ood_probability,in_domain
+so i rent a hyundai elantra when i need one,negative,out_of_domain,0.482,ood_class,in_domain
+okay i rent a mazda when i need one,negative,out_of_domain,0.528,ood_class,in_domain
+i mean i rent a mazda when i need one,negative,out_of_domain,0.611,ood_class,in_domain
+i rent a station wagon when i need one i guess,negative,out_of_domain,0.432,ood_class,in_domain
+i rent a van when i need one sorry,negative,out_of_domain,0.61,ood_class,in_domain
+actually i rent a hatchback when i need one,negative,out_of_domain,0.613,ood_class,in_domain
+i rent a station wagon when i need one,negative,out_of_domain,0.451,ood_class,in_domain
+i rent a old truck when i need one thanks,negative,out_of_domain,0.52,ood_class,in_domain
+well i rent a sedan when i need one,negative,out_of_domain,0.473,ood_class,in_domain
+let me think i rent a bmw when i need one i guess,negative,out_of_domain,0.638,ood_class,in_domain
+yeah i rent a hyundai elantra when i need one,negative,affirmative,0.506,ood_probability,in_domain
+i rent a ford f150 when i need one i guess,negative,out_of_domain,0.533,ood_class,in_domain
+yeah so i rent a honda civic when i need one thanks,negative,negative,0.443,ood_probability,in_domain
+actually i rent a bmw when i need one,negative,out_of_domain,0.653,ood_class,in_domain
+i rent a nissan sunny when i need one,negative,out_of_domain,0.464,ood_class,in_domain
+okay i rent a station wagon when i need one,negative,out_of_domain,0.376,ood_class,in_domain
+i rent a camry when i need one,negative,out_of_domain,0.589,ood_class,in_domain
+i rent a toyota corolla when i need one,negative,out_of_domain,0.469,ood_class,in_domain
+nope i sold the hyundai elantra last year,negative,negative,0.505,low_confidence,in_domain
+nope i sold the sedan last year,negative,negative,0.655,low_confidence,in_domain
+nope i sold the minivan last year i guess,negative,negative,0.623,low_confidence,in_domain
+nope i sold the small car last year sorry,negative,negative,0.719,uncertain_confirm,in_domain
+so nope i sold the hyundai elantra last year please,negative,negative,0.569,low_confidence,in_domain
+nope i sold the toyota corolla last year,negative,affirmative,0.507,low_confidence,in_domain
+nope i sold the hyundai elantra last year you know,negative,negative,0.511,low_confidence,in_domain
+let me think nope i sold the suv last year,negative,negative,0.598,low_confidence,in_domain
+nope i sold the family car last year i guess,negative,affirmative,0.509,low_confidence,in_domain
+well nope i sold the van last year,negative,negative,0.631,low_confidence,in_domain
+okay nope i sold the kia sportage last year,negative,negative,0.639,low_confidence,in_domain
+nope i sold the suv last year you know,negative,negative,0.646,low_confidence,in_domain
+okay nope i sold the toyota hilux last year right now,negative,affirmative,0.529,low_confidence,in_domain
+so nope i sold the family car last year thanks,negative,negative,0.52,low_confidence,in_domain
+nope i sold the pickup truck last year you know,negative,negative,0.491,low_confidence,in_domain
+nope i sold the suzuki alto last year,negative,negative,0.577,low_confidence,in_domain
+nope i sold the station wagon last year,negative,affirmative,0.537,low_confidence,in_domain
+nope i sold the honda civic last year as of now,negative,negative,0.559,low_confidence,in_domain
+nope i sold the minivan last year you know,negative,negative,0.668,low_confidence,in_domain
+nope i sold the suv last year right now,negative,negative,0.65,low_confidence,in_domain
+i gave my car back to the dealership at the end of the lease,negative,negative,0.515,ood_probability,in_domain
+i gave my car back to the dealership at the end of the lease please,negative,negative,0.551,ood_probability,in_domain
+so i gave my car back to the dealership at the end of the lease right now,negative,negative,0.697,ood_probability,in_domain
+i mean i gave my car back to the dealership at the end of the lease you know,negative,negative,0.533,ood_probability,in_domain
+i gave my car back to the dealership at the end of the lease as of now,negative,negative,0.685,ood_probability,in_domain
+i gave my car back to the dealership at the end of the lease thanks,negative,negative,0.554,ood_probability,in_domain
+let me think negative i do not own a volkswagen golf as of now,negative,negative,0.845,uncertain_confirm,in_domain
+let me think negative i do not own a volkswagen golf you know,negative,negative,0.825,uncertain_confirm,in_domain
+negative i do not own a chevy silverado,negative,negative,0.9,uncertain_confirm,in_domain
+well negative i do not own a hyundai elantra to be honest,negative,negative,0.887,uncertain_confirm,in_domain
+negative i do not own a chevy silverado i guess,negative,negative,0.894,uncertain_confirm,in_domain
+okay negative i do not own a ford f150 as of now,negative,negative,0.901,uncertain_confirm,in_domain
+yeah negative i do not own a camry please,negative,negative,0.875,uncertain_confirm,in_domain
+well negative i do not own a chevy silverado,negative,negative,0.866,uncertain_confirm,in_domain
+negative i do not own a pickup truck sorry,negative,negative,0.927,uncertain_confirm,in_domain
+i don't understand the question,out_of_domain,negative,0.968,accepted,unseen_ood

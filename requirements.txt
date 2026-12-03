@@ -1,0 +1,20 @@
+# Core (needed for every backend, incl. the CPU baseline)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+joblib>=1.3
+matplotlib>=3.8
+tqdm>=4.66
+
+# Transformer fine-tuning + export
+torch>=2.1
+transformers>=4.40
+tokenizers>=0.19
+
+# Low-latency serving (ONNX Runtime, int8 dynamic quantisation)
+onnx>=1.16
+onnxruntime>=1.18
+
+# Dev
+pytest>=8.0

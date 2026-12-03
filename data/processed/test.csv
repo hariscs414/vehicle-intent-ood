@@ -1,0 +1,493 @@
+text,label,group,split
+i have a small car,0,aff::i have a {veh},test
+yeah so i have a kia sportage as of now,0,aff::i have a {veh},test
+i have a van to be honest,0,aff::i have a {veh},test
+let me think i have a old truck,0,aff::i have a {veh},test
+i have a chevy silverado right now,0,aff::i have a {veh},test
+i have a hatchback right now,0,aff::i have a {veh},test
+Actually i have a hatchback.,0,aff::i have a {veh},test
+Hmm i have a camry please,0,aff::i have a {veh},test
+I have a old truck,0,aff::i have a {veh},test
+um i have a SUV,0,aff::i have a {veh},test
+actually i have a suv right now,0,aff::i have a {veh},test
+I have a pickup truck?,0,aff::i have a {veh},test
+I have a kia sportage sorry.,0,aff::i have a {veh},test
+well i have a station wagon sorry,0,aff::i have a {veh},test
+"Yeah, so i have a jeep.",0,aff::i have a {veh},test
+uh i have a suv thanks,0,aff::i have a {veh},test
+let me think i have a hyundai elantra,0,aff::i have a {veh},test
+i have a suv to be honest,0,aff::i have a {veh},test
+I have a minivan!,0,aff::i have a {veh},test
+actually i have a van you know,0,aff::i have a {veh},test
+hmm yes it's a toyota hilux,0,aff::yes it's a {veh},test
+yes it's a suv as of now,0,aff::yes it's a {veh},test
+uh yes it's a toyota corolla,0,aff::yes it's a {veh},test
+yes it's a old truck you know,0,aff::yes it's a {veh},test
+Hmm yes it's a station wagon.,0,aff::yes it's a {veh},test
+I mean yes it's a nissan sunny you know.,0,aff::yes it's a {veh},test
+yes it's a minivan i guess,0,aff::yes it's a {veh},test
+yes it's a ford f150 sorry,0,aff::yes it's a {veh},test
+Hmm yes it's a pickup truck i guess.,0,aff::yes it's a {veh},test
+Yes it's a ford f150!,0,aff::yes it's a {veh},test
+yes it's a sedan,0,aff::yes it's a {veh},test
+well yes it's a van thanks,0,aff::yes it's a {veh},test
+i mean yes it's a station wagon right now,0,aff::yes it's a {veh},test
+yes it's a chevy silverado sorry,0,aff::yes it's a {veh},test
+Hmm yes it's a suzuki alto sorry,0,aff::yes it's a {veh},test
+yeah so yes it's a camry you know,0,aff::yes it's a {veh},test
+yes it's a volkswagen golf thanks,0,aff::yes it's a {veh},test
+yes it's a suzuki alto,0,aff::yes it's a {veh},test
+um yes it's a small car,0,aff::yes it's a {veh},test
+let me think yes it's a minivan right now,0,aff::yes it's a {veh},test
+Yes my wife and i own a SUV!,0,aff::yes my wife and i own a {veh},test
+um yes my wife and i own a chevy silverado you know,0,aff::yes my wife and i own a {veh},test
+Uh yes my wife and i own a suv i guess!,0,aff::yes my wife and i own a {veh},test
+Actually yes my wife and i own a chevy silverado sorry!,0,aff::yes my wife and i own a {veh},test
+yeah so yes my wife and i own a volkswagen golf,0,aff::yes my wife and i own a {veh},test
+i mean yes my wife and i own a station wagon,0,aff::yes my wife and i own a {veh},test
+Yes my wife and i own a tesla to be honest?,0,aff::yes my wife and i own a {veh},test
+yes my wife and i own a volkswagen golf,0,aff::yes my wife and i own a {veh},test
+yes my wife and i own a volkswagen golf sorry,0,aff::yes my wife and i own a {veh},test
+uh yes my wife and i own a minivan,0,aff::yes my wife and i own a {veh},test
+let me think yes my wife and i own a hyundai elantra sorry,0,aff::yes my wife and i own a {veh},test
+oh yes my wife and i own a toyota corolla,0,aff::yes my wife and i own a {veh},test
+yes my wife and i own a toyota hilux,0,aff::yes my wife and i own a {veh},test
+Let me think yes my wife and i own a bmw right now,0,aff::yes my wife and i own a {veh},test
+I mean yes my wife and i own a camry you know!,0,aff::yes my wife and i own a {veh},test
+let me think yes my wife and i own a station wagon i guess,0,aff::yes my wife and i own a {veh},test
+i mean yes my wife and i own a hatchback sorry,0,aff::yes my wife and i own a {veh},test
+yeah so yes my wife and i own a camry,0,aff::yes my wife and i own a {veh},test
+okay yes my wife and i own a sedan as of now,0,aff::yes my wife and i own a {veh},test
+hmm yes my wife and i own a van as of now,0,aff::yes my wife and i own a {veh},test
+my old truck is in the garage,0,aff::my {veh} is in the garage,test
+i mean my chevy silverado is in the garage as of now,0,aff::my {veh} is in the garage,test
+well my bmw is in the garage,0,aff::my {veh} is in the garage,test
+my small car is in the garage please,0,aff::my {veh} is in the garage,test
+My bmw is in the garage right now!,0,aff::my {veh} is in the garage,test
+well my tesla is in the garage right now,0,aff::my {veh} is in the garage,test
+my suzuki alto is in the garage sorry,0,aff::my {veh} is in the garage,test
+my toyota corolla is in the garage,0,aff::my {veh} is in the garage,test
+My tesla is in the garage please.,0,aff::my {veh} is in the garage,test
+um my suzuki alto is in the garage right now,0,aff::my {veh} is in the garage,test
+My hyundai elantra is in the garage i guess?,0,aff::my {veh} is in the garage,test
+Okay my old truck is in the garage you know?,0,aff::my {veh} is in the garage,test
+my nissan sunny is in the garage please,0,aff::my {veh} is in the garage,test
+My minivan is in the garage?,0,aff::my {veh} is in the garage,test
+I mean my camry is in the garage.,0,aff::my {veh} is in the garage,test
+actually my volkswagen golf is in the garage as of now,0,aff::my {veh} is in the garage,test
+my van is in the garage please,0,aff::my {veh} is in the garage,test
+my ford f150 is in the garage thanks,0,aff::my {veh} is in the garage,test
+my station wagon is in the garage,0,aff::my {veh} is in the garage,test
+so my old truck is in the garage,0,aff::my {veh} is in the garage,test
+okay yes a 2009 sedan,0,aff::yes a {year} {veh},test
+so yes a 2022 old truck you know,0,aff::yes a {year} {veh},test
+i mean yes a 2015 bmw thanks,0,aff::yes a {year} {veh},test
+yeah so yes a 2022 ford f150 thanks,0,aff::yes a {year} {veh},test
+yes a 2019 suv to be honest,0,aff::yes a {year} {veh},test
+i mean yes a 2022 van you know,0,aff::yes a {year} {veh},test
+Uh yes a 2019 mazda,0,aff::yes a {year} {veh},test
+Yes a 2015 toyota corolla.,0,aff::yes a {year} {veh},test
+uh yes a 2015 mazda,0,aff::yes a {year} {veh},test
+hmm yes a 2020 suzuki alto,0,aff::yes a {year} {veh},test
+Yes a 2020 small car thanks.,0,aff::yes a {year} {veh},test
+actually yes a 2015 station wagon,0,aff::yes a {year} {veh},test
+okay yes a 2020 suv right now,0,aff::yes a {year} {veh},test
+yes a 2020 SUV,0,aff::yes a {year} {veh},test
+um yes a 2015 camry please,0,aff::yes a {year} {veh},test
+yes a 2019 bmw,0,aff::yes a {year} {veh},test
+yes a 2019 minivan,0,aff::yes a {year} {veh},test
+i mean yes a 2012 hatchback you know,0,aff::yes a {year} {veh},test
+Yes a 2018 sedan.,0,aff::yes a {year} {veh},test
+uh yes a 2015 station wagon,0,aff::yes a {year} {veh},test
+Um that's right i have a tesla i guess.,0,aff::that's right i have a {veh},test
+i mean that's right i have a volkswagen golf you know,0,aff::that's right i have a {veh},test
+hmm that's right i have a volkswagen golf please,0,aff::that's right i have a {veh},test
+that's right i have a hyundai elantra,0,aff::that's right i have a {veh},test
+that's right i have a SUV,0,aff::that's right i have a {veh},test
+yeah so that's right i have a volkswagen golf right now,0,aff::that's right i have a {veh},test
+that's right i have a sedan,0,aff::that's right i have a {veh},test
+that's right i have a toyota corolla right now,0,aff::that's right i have a {veh},test
+yeah so that's right i have a jeep to be honest,0,aff::that's right i have a {veh},test
+that's right i have a hatchback,0,aff::that's right i have a {veh},test
+That's right i have a minivan please.,0,aff::that's right i have a {veh},test
+that's right i have a old truck as of now,0,aff::that's right i have a {veh},test
+i mean that's right i have a family car,0,aff::that's right i have a {veh},test
+um that's right i have a volkswagen golf thanks,0,aff::that's right i have a {veh},test
+um that's right i have a minivan as of now,0,aff::that's right i have a {veh},test
+That's right i have a van to be honest.,0,aff::that's right i have a {veh},test
+That's right i have a family car,0,aff::that's right i have a {veh},test
+oh that's right i have a hyundai elantra as of now,0,aff::that's right i have a {veh},test
+yeah so that's right i have a tesla to be honest,0,aff::that's right i have a {veh},test
+that's right i have a toyota corolla,0,aff::that's right i have a {veh},test
+actually yes sir i own a suv sorry,0,aff::yes sir i own a {veh},test
+oh yes sir i own a hatchback,0,aff::yes sir i own a {veh},test
+oh yes sir i own a hatchback sorry,0,aff::yes sir i own a {veh},test
+so yes sir i own a sedan to be honest,0,aff::yes sir i own a {veh},test
+yes sir i own a suzuki alto,0,aff::yes sir i own a {veh},test
+hmm yes sir i own a van to be honest,0,aff::yes sir i own a {veh},test
+um yes sir i own a sedan,0,aff::yes sir i own a {veh},test
+well yes sir i own a sedan thanks,0,aff::yes sir i own a {veh},test
+yes sir i own a toyota hilux,0,aff::yes sir i own a {veh},test
+so yes sir i own a toyota hilux to be honest,0,aff::yes sir i own a {veh},test
+oh yes sir i own a suv sorry,0,aff::yes sir i own a {veh},test
+I mean yes sir i own a tesla?,0,aff::yes sir i own a {veh},test
+yes sir i own a station wagon,0,aff::yes sir i own a {veh},test
+Let me think yes sir i own a SUV you know!,0,aff::yes sir i own a {veh},test
+yes sir i own a hyundai elantra right now,0,aff::yes sir i own a {veh},test
+let me think yes sir i own a family car please,0,aff::yes sir i own a {veh},test
+yes sir i own a jeep,0,aff::yes sir i own a {veh},test
+Uh yes sir i own a chevy silverado right now!,0,aff::yes sir i own a {veh},test
+So yes sir i own a volkswagen golf to be honest?,0,aff::yes sir i own a {veh},test
+Yes sir i own a station wagon please,0,aff::yes sir i own a {veh},test
+Yeah i own a scooter and a toyota corolla i guess.,0,aff::yeah i own a {bike} and a {veh},test
+actually yeah i own a scooter and a station wagon as of now,0,aff::yeah i own a {bike} and a {veh},test
+uh yeah i own a e-bike and a nissan sunny,0,aff::yeah i own a {bike} and a {veh},test
+oh yeah i own a e-bike and a honda civic thanks,0,aff::yeah i own a {bike} and a {veh},test
+okay yeah i own a bike and a sedan to be honest,0,aff::yeah i own a {bike} and a {veh},test
+hmm yeah i own a e-bike and a ford f150 thanks,0,aff::yeah i own a {bike} and a {veh},test
+yeah i own a harley and a camry,0,aff::yeah i own a {bike} and a {veh},test
+I mean yeah i own a motorbike and a chevy silverado you know.,0,aff::yeah i own a {bike} and a {veh},test
+let me think yeah i own a dirt bike and a volkswagen golf i guess,0,aff::yeah i own a {bike} and a {veh},test
+Yeah i own a dirt bike and a tesla sorry.,0,aff::yeah i own a {bike} and a {veh},test
+um yeah i own a bicycle and a camry,0,aff::yeah i own a {bike} and a {veh},test
+i mean yeah i own a bike and a minivan i guess,0,aff::yeah i own a {bike} and a {veh},test
+yeah i own a vespa and a mazda sorry,0,aff::yeah i own a {bike} and a {veh},test
+Hmm yeah i own a harley and a old truck right now!,0,aff::yeah i own a {bike} and a {veh},test
+So yeah i own a vespa and a toyota corolla as of now.,0,aff::yeah i own a {bike} and a {veh},test
+let me think yeah i own a motorbike and a mazda,0,aff::yeah i own a {bike} and a {veh},test
+well yeah i own a moped and a tesla to be honest,0,aff::yeah i own a {bike} and a {veh},test
+hmm yeah i own a scooter and a minivan i guess,0,aff::yeah i own a {bike} and a {veh},test
+um yeah i own a scooter and a suzuki alto i guess,0,aff::yeah i own a {bike} and a {veh},test
+so yeah i own a motorcycle and a family car please,0,aff::yeah i own a {bike} and a {veh},test
+yeah so i thought about selling it but yes i still own my suzuki alto,0,aff::i thought about selling it but yes i still own my {veh},test
+Hmm i thought about selling it but yes i still own my toyota corolla?,0,aff::i thought about selling it but yes i still own my {veh},test
+i thought about selling it but yes i still own my toyota hilux right now,0,aff::i thought about selling it but yes i still own my {veh},test
+I thought about selling it but yes i still own my volkswagen golf?,0,aff::i thought about selling it but yes i still own my {veh},test
+Um i thought about selling it but yes i still own my tesla i guess?,0,aff::i thought about selling it but yes i still own my {veh},test
+okay i thought about selling it but yes i still own my toyota hilux to be honest,0,aff::i thought about selling it but yes i still own my {veh},test
+"Yeah, so i thought about selling it but yes i still own my hatchback right now?",0,aff::i thought about selling it but yes i still own my {veh},test
+I thought about selling it but yes i still own my ford f150 please,0,aff::i thought about selling it but yes i still own my {veh},test
+okay i thought about selling it but yes i still own my nissan sunny thanks,0,aff::i thought about selling it but yes i still own my {veh},test
+Yeah so i thought about selling it but yes i still own my suv you know!,0,aff::i thought about selling it but yes i still own my {veh},test
+um i thought about selling it but yes i still own my hatchback,0,aff::i thought about selling it but yes i still own my {veh},test
+i mean i thought about selling it but yes i still own my nissan sunny to be honest,0,aff::i thought about selling it but yes i still own my {veh},test
+i thought about selling it but yes i still own my honda civic please,0,aff::i thought about selling it but yes i still own my {veh},test
+let me think i thought about selling it but yes i still own my small car,0,aff::i thought about selling it but yes i still own my {veh},test
+i thought about selling it but yes i still own my minivan,0,aff::i thought about selling it but yes i still own my {veh},test
+I thought about selling it but yes i still own my kia sportage i guess!,0,aff::i thought about selling it but yes i still own my {veh},test
+uh i thought about selling it but yes i still own my tesla please,0,aff::i thought about selling it but yes i still own my {veh},test
+oh i thought about selling it but yes i still own my jeep as of now,0,aff::i thought about selling it but yes i still own my {veh},test
+uh i thought about selling it but yes i still own my toyota hilux,0,aff::i thought about selling it but yes i still own my {veh},test
+Uh i thought about selling it but yes i still own my mazda,0,aff::i thought about selling it but yes i still own my {veh},test
+Well of course i drive a old truck as of now?,0,aff::of course i drive a {veh},test
+Oh of course i drive a van.,0,aff::of course i drive a {veh},test
+let me think of course i drive a chevy silverado to be honest,0,aff::of course i drive a {veh},test
+um of course i drive a suzuki alto,0,aff::of course i drive a {veh},test
+okay of course i drive a bmw please,0,aff::of course i drive a {veh},test
+Of course i drive a suv i guess.,0,aff::of course i drive a {veh},test
+Oh of course i drive a honda civic,0,aff::of course i drive a {veh},test
+let me think of course i drive a volkswagen golf,0,aff::of course i drive a {veh},test
+of course i drive a van as of now,0,aff::of course i drive a {veh},test
+Let me think of course i drive a station wagon to be honest.,0,aff::of course i drive a {veh},test
+oh of course i drive a minivan,0,aff::of course i drive a {veh},test
+of course i drive a sedan thanks,0,aff::of course i drive a {veh},test
+Of course i drive a nissan sunny?,0,aff::of course i drive a {veh},test
+yeah so of course i drive a toyota hilux sorry,0,aff::of course i drive a {veh},test
+uh of course i drive a chevy silverado,0,aff::of course i drive a {veh},test
+um of course i drive a toyota corolla thanks,0,aff::of course i drive a {veh},test
+Of course i drive a volkswagen golf.,0,aff::of course i drive a {veh},test
+uh of course i drive a small car,0,aff::of course i drive a {veh},test
+actually of course i drive a hyundai elantra,0,aff::of course i drive a {veh},test
+um of course i drive a chevy silverado i guess,0,aff::of course i drive a {veh},test
+um yep that is my tesla in the driveway,0,aff::yep that is my {veh} in the driveway,test
+So yep that is my mazda in the driveway!,0,aff::yep that is my {veh} in the driveway,test
+Yep that is my station wagon in the driveway thanks.,0,aff::yep that is my {veh} in the driveway,test
+Yep that is my toyota hilux in the driveway right now!,0,aff::yep that is my {veh} in the driveway,test
+yep that is my old truck in the driveway right now,0,aff::yep that is my {veh} in the driveway,test
+oh yep that is my jeep in the driveway you know,0,aff::yep that is my {veh} in the driveway,test
+actually yep that is my sedan in the driveway you know,0,aff::yep that is my {veh} in the driveway,test
+Yep that is my bmw in the driveway!,0,aff::yep that is my {veh} in the driveway,test
+yep that is my chevy silverado in the driveway,0,aff::yep that is my {veh} in the driveway,test
+well yep that is my jeep in the driveway to be honest,0,aff::yep that is my {veh} in the driveway,test
+Yep that is my family car in the driveway.,0,aff::yep that is my {veh} in the driveway,test
+yeah so yep that is my sedan in the driveway right now,0,aff::yep that is my {veh} in the driveway,test
+yep that is my SUV in the driveway please,0,aff::yep that is my {veh} in the driveway,test
+actually yep that is my volkswagen golf in the driveway i guess,0,aff::yep that is my {veh} in the driveway,test
+um yep that is my toyota corolla in the driveway right now,0,aff::yep that is my {veh} in the driveway,test
+oh yep that is my old truck in the driveway,0,aff::yep that is my {veh} in the driveway,test
+Actually yep that is my old truck in the driveway i guess,0,aff::yep that is my {veh} in the driveway,test
+Yep that is my van in the driveway as of now.,0,aff::yep that is my {veh} in the driveway,test
+uh yep that is my honda civic in the driveway as of now,0,aff::yep that is my {veh} in the driveway,test
+yep that is my honda civic in the driveway right now,0,aff::yep that is my {veh} in the driveway,test
+I sold my car last month right now.,1,neg::i sold my car last month,test
+Yeah so i sold my car last month i guess?,1,neg::i sold my car last month,test
+uh i sold my car last month i guess,1,neg::i sold my car last month,test
+Actually i sold my car last month please,1,neg::i sold my car last month,test
+actually i sold my car last month i guess,1,neg::i sold my car last month,test
+yeah i sold my car last month i guess,1,neg::i sold my car last month,test
+um no i lease my volkswagen golf thanks,1,neg::no i lease my {veh},test
+no i lease my small car,1,neg::no i lease my {veh},test
+yeah so no i lease my old truck,1,neg::no i lease my {veh},test
+yeah no i lease my hyundai elantra you know,1,neg::no i lease my {veh},test
+no i lease my mazda i guess,1,neg::no i lease my {veh},test
+no i lease my camry sorry,1,neg::no i lease my {veh},test
+let me think no i lease my old truck,1,neg::no i lease my {veh},test
+actually no i lease my honda civic,1,neg::no i lease my {veh},test
+Uh no i lease my SUV.,1,neg::no i lease my {veh},test
+Actually no i lease my nissan sunny please.,1,neg::no i lease my {veh},test
+no i lease my chevy silverado thanks,1,neg::no i lease my {veh},test
+i mean no i lease my ford f150,1,neg::no i lease my {veh},test
+so no i lease my small car,1,neg::no i lease my {veh},test
+Uh no i lease my jeep thanks.,1,neg::no i lease my {veh},test
+oh no i lease my station wagon,1,neg::no i lease my {veh},test
+yeah no i lease my station wagon right now,1,neg::no i lease my {veh},test
+i mean no i lease my volkswagen golf as of now,1,neg::no i lease my {veh},test
+no i lease my volkswagen golf sorry,1,neg::no i lease my {veh},test
+Oh no i lease my minivan,1,neg::no i lease my {veh},test
+Oh no i lease my suzuki alto i guess,1,neg::no i lease my {veh},test
+i rent a pickup truck when i need one thanks,1,neg::i rent a {veh} when i need one,test
+Okay i rent a family car when i need one thanks!,1,neg::i rent a {veh} when i need one,test
+so i rent a hyundai elantra when i need one,1,neg::i rent a {veh} when i need one,test
+Okay i rent a mazda when i need one,1,neg::i rent a {veh} when i need one,test
+I mean i rent a mazda when i need one,1,neg::i rent a {veh} when i need one,test
+i rent a station wagon when i need one i guess,1,neg::i rent a {veh} when i need one,test
+oh i rent a van when i need one sorry,1,neg::i rent a {veh} when i need one,test
+actually i rent a hatchback when i need one,1,neg::i rent a {veh} when i need one,test
+uh i rent a station wagon when i need one,1,neg::i rent a {veh} when i need one,test
+Hmm i rent a old truck when i need one thanks,1,neg::i rent a {veh} when i need one,test
+well i rent a sedan when i need one,1,neg::i rent a {veh} when i need one,test
+Let me think i rent a bmw when i need one i guess,1,neg::i rent a {veh} when i need one,test
+yeah i rent a hyundai elantra when i need one,1,neg::i rent a {veh} when i need one,test
+I rent a ford f150 when i need one i guess?,1,neg::i rent a {veh} when i need one,test
+Yeah so i rent a honda civic when i need one thanks,1,neg::i rent a {veh} when i need one,test
+actually i rent a bmw when i need one,1,neg::i rent a {veh} when i need one,test
+I rent a nissan sunny when i need one.,1,neg::i rent a {veh} when i need one,test
+okay i rent a station wagon when i need one,1,neg::i rent a {veh} when i need one,test
+i rent a camry when i need one,1,neg::i rent a {veh} when i need one,test
+i rent a toyota corolla when i need one,1,neg::i rent a {veh} when i need one,test
+nope i sold the hyundai elantra last year,1,neg::nope i sold the {veh} last year,test
+"Um nope i, sold the sedan last year.",1,neg::nope i sold the {veh} last year,test
+nope i sold the minivan last year i guess,1,neg::nope i sold the {veh} last year,test
+um nope i sold the small car last year sorry,1,neg::nope i sold the {veh} last year,test
+so nope i sold the hyundai elantra last year please,1,neg::nope i sold the {veh} last year,test
+"Uh nope i, sold the toyota corolla last year",1,neg::nope i sold the {veh} last year,test
+nope i sold the hyundai elantra last year you know,1,neg::nope i sold the {veh} last year,test
+let me think nope i sold the SUV last year,1,neg::nope i sold the {veh} last year,test
+uh nope i sold the family car last year i guess,1,neg::nope i sold the {veh} last year,test
+"Well nope i, sold the van last year!",1,neg::nope i sold the {veh} last year,test
+"Okay nope i, sold the kia sportage last year.",1,neg::nope i sold the {veh} last year,test
+oh nope i sold the suv last year you know,1,neg::nope i sold the {veh} last year,test
+okay nope i sold the toyota hilux last year right now,1,neg::nope i sold the {veh} last year,test
+so nope i sold the family car last year thanks,1,neg::nope i sold the {veh} last year,test
+nope i sold the pickup truck last year you know,1,neg::nope i sold the {veh} last year,test
+"Nope i, sold the suzuki alto last year",1,neg::nope i sold the {veh} last year,test
+nope i sold the station wagon last year,1,neg::nope i sold the {veh} last year,test
+Nope i sold the honda civic last year as of now!,1,neg::nope i sold the {veh} last year,test
+nope i sold the minivan last year you know,1,neg::nope i sold the {veh} last year,test
+oh nope i sold the SUV last year right now,1,neg::nope i sold the {veh} last year,test
+oh i gave my car back to the dealership at the end of the lease,1,neg::i gave my car back to the dealership at the end of the lease,test
+I gave my car back to the dealership at the end of the lease please?,1,neg::i gave my car back to the dealership at the end of the lease,test
+so i gave my car back to the dealership at the end of the lease right now,1,neg::i gave my car back to the dealership at the end of the lease,test
+i mean i gave my car back to the dealership at the end of the lease you know,1,neg::i gave my car back to the dealership at the end of the lease,test
+I gave my car back to the dealership at the end of the lease as of now.,1,neg::i gave my car back to the dealership at the end of the lease,test
+hmm i gave my car back to the dealership at the end of the lease thanks,1,neg::i gave my car back to the dealership at the end of the lease,test
+let me think i just use a harley,1,neg::i just use a {bike},test
+um i just use a bicycle i guess,1,neg::i just use a {bike},test
+oh i just use a moped to be honest,1,neg::i just use a {bike},test
+okay i just use a moped you know,1,neg::i just use a {bike},test
+i just use a harley,1,neg::i just use a {bike},test
+actually i just use a vespa,1,neg::i just use a {bike},test
+yeah so i just use a e-bike,1,neg::i just use a {bike},test
+So i just use a motorbike?,1,neg::i just use a {bike},test
+let me think i just use a e-bike as of now,1,neg::i just use a {bike},test
+i just use a scooter,1,neg::i just use a {bike},test
+oh i just use a motorcycle,1,neg::i just use a {bike},test
+i just use a moped thanks,1,neg::i just use a {bike},test
+So i just use a e-bike.,1,neg::i just use a {bike},test
+I just use a motorbike as of now!,1,neg::i just use a {bike},test
+uh i just use a vespa right now,1,neg::i just use a {bike},test
+Um i just use a motorcycle sorry.,1,neg::i just use a {bike},test
+i just use a moped,1,neg::i just use a {bike},test
+yeah i just use a scooter please,1,neg::i just use a {bike},test
+i mean i just use a harley,1,neg::i just use a {bike},test
+So i just use a scooter!,1,neg::i just use a {bike},test
+well negative i do not own a old truck sorry,1,neg::negative i do not own a {veh},test
+Let me think negative i do not own a volkswagen golf as of now?,1,neg::negative i do not own a {veh},test
+um negative i do not own a suv thanks,1,neg::negative i do not own a {veh},test
+Let me think negative i do not own a volkswagen golf you know,1,neg::negative i do not own a {veh},test
+negative i do not own a nissan sunny,1,neg::negative i do not own a {veh},test
+actually negative i do not own a SUV,1,neg::negative i do not own a {veh},test
+negative i do not own a chevy silverado,1,neg::negative i do not own a {veh},test
+uh negative i do not own a ford f150,1,neg::negative i do not own a {veh},test
+okay negative i do not own a bmw to be honest,1,neg::negative i do not own a {veh},test
+negative i do not own a van you know,1,neg::negative i do not own a {veh},test
+Well negative i do not own a hyundai elantra to be honest.,1,neg::negative i do not own a {veh},test
+negative i do not own a chevy silverado i guess,1,neg::negative i do not own a {veh},test
+Okay negative i do not own a ford f150 as of now.,1,neg::negative i do not own a {veh},test
+negative i do not own a tesla,1,neg::negative i do not own a {veh},test
+uh negative i do not own a suzuki alto sorry,1,neg::negative i do not own a {veh},test
+Yeah negative i do not own a camry please?,1,neg::negative i do not own a {veh},test
+Oh negative i do not own a SUV to be honest.,1,neg::negative i do not own a {veh},test
+negative i do not own a camry i guess,1,neg::negative i do not own a {veh},test
+well negative i do not own a chevy silverado,1,neg::negative i do not own a {veh},test
+oh negative i do not own a pickup truck sorry,1,neg::negative i do not own a {veh},test
+Yeah no i only ride a electric scooter please?,1,neg::no i only ride a {bike},test
+actually no i only ride a dirt bike please,1,neg::no i only ride a {bike},test
+Oh no i only ride a e-bike?,1,neg::no i only ride a {bike},test
+actually no i only ride a motorcycle i guess,1,neg::no i only ride a {bike},test
+no i only ride a dirt bike sorry,1,neg::no i only ride a {bike},test
+i mean no i only ride a harley,1,neg::no i only ride a {bike},test
+uh no i only ride a bike right now,1,neg::no i only ride a {bike},test
+actually no i only ride a bicycle as of now,1,neg::no i only ride a {bike},test
+let me think no i only ride a moped to be honest,1,neg::no i only ride a {bike},test
+no i only ride a bicycle as of now,1,neg::no i only ride a {bike},test
+yeah so no i only ride a bike,1,neg::no i only ride a {bike},test
+uh no i only ride a scooter you know,1,neg::no i only ride a {bike},test
+Um no i only ride a vespa.,1,neg::no i only ride a {bike},test
+no i only ride a harley you know,1,neg::no i only ride a {bike},test
+yeah no i only ride a bike,1,neg::no i only ride a {bike},test
+i mean no i only ride a bike right now,1,neg::no i only ride a {bike},test
+No i only ride a moped please.,1,neg::no i only ride a {bike},test
+actually no i only ride a bicycle to be honest,1,neg::no i only ride a {bike},test
+no i only ride a dirt bike,1,neg::no i only ride a {bike},test
+no i only ride a harley,1,neg::no i only ride a {bike},test
+uh no i get around by vespa only,1,neg::no i get around by {bike} only,test
+oh no i get around by motorcycle only,1,neg::no i get around by {bike} only,test
+Oh no i get around by bike only i guess!,1,neg::no i get around by {bike} only,test
+actually no i get around by moped only,1,neg::no i get around by {bike} only,test
+no i get around by harley only please,1,neg::no i get around by {bike} only,test
+Well no i get around by motorcycle only you know.,1,neg::no i get around by {bike} only,test
+No i get around by bike only thanks.,1,neg::no i get around by {bike} only,test
+So no i get around by bike only,1,neg::no i get around by {bike} only,test
+hmm no i get around by scooter only,1,neg::no i get around by {bike} only,test
+Oh no i get around by dirt bike only thanks!,1,neg::no i get around by {bike} only,test
+uh no i get around by electric scooter only,1,neg::no i get around by {bike} only,test
+well no i get around by harley only,1,neg::no i get around by {bike} only,test
+i mean no i get around by motorbike only,1,neg::no i get around by {bike} only,test
+oh no i get around by motorbike only right now,1,neg::no i get around by {bike} only,test
+no i get around by motorbike only as of now,1,neg::no i get around by {bike} only,test
+actually no i get around by electric scooter only right now,1,neg::no i get around by {bike} only,test
+hmm no i get around by e-bike only,1,neg::no i get around by {bike} only,test
+um no i get around by dirt bike only,1,neg::no i get around by {bike} only,test
+okay no i get around by moped only,1,neg::no i get around by {bike} only,test
+oh no i get around by motorcycle only right now,1,neg::no i get around by {bike} only,test
+well no that small car belongs to my uncle as of now,1,neg::no that {veh} belongs to my {rel},test
+no that tesla belongs to my friend,1,neg::no that {veh} belongs to my {rel},test
+no that suv belongs to my mom sorry,1,neg::no that {veh} belongs to my {rel},test
+uh no that hatchback belongs to my dad,1,neg::no that {veh} belongs to my {rel},test
+no that bmw belongs to my brother i guess,1,neg::no that {veh} belongs to my {rel},test
+"No that tesla belongs to my sister, sorry.",1,neg::no that {veh} belongs to my {rel},test
+hmm no that pickup truck belongs to my mother you know,1,neg::no that {veh} belongs to my {rel},test
+hmm no that old truck belongs to my sister please,1,neg::no that {veh} belongs to my {rel},test
+okay no that toyota hilux belongs to my mother,1,neg::no that {veh} belongs to my {rel},test
+no that hatchback belongs to my husband to be honest,1,neg::no that {veh} belongs to my {rel},test
+No that pickup truck belongs to my mother,1,neg::no that {veh} belongs to my {rel},test
+"Yeah, so no that hyundai elantra belongs to my sister!",1,neg::no that {veh} belongs to my {rel},test
+oh no that pickup truck belongs to my cousin,1,neg::no that {veh} belongs to my {rel},test
+so no that volkswagen golf belongs to my uncle please,1,neg::no that {veh} belongs to my {rel},test
+um no that chevy silverado belongs to my father,1,neg::no that {veh} belongs to my {rel},test
+oh no that pickup truck belongs to my roommate,1,neg::no that {veh} belongs to my {rel},test
+no that ford f150 belongs to my mom as of now,1,neg::no that {veh} belongs to my {rel},test
+hmm no that hyundai elantra belongs to my neighbor to be honest,1,neg::no that {veh} belongs to my {rel},test
+um no that station wagon belongs to my roommate you know,1,neg::no that {veh} belongs to my {rel},test
+no that SUV belongs to my wife you know,1,neg::no that {veh} belongs to my {rel},test
+i mean no i'm still paying a lease on a hyundai elantra,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a kia sportage thanks,1,neg::no i'm still paying a lease on a {veh},test
+yeah so no i'm still paying a lease on a nissan sunny,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a kia sportage,1,neg::no i'm still paying a lease on a {veh},test
+Uh no i'm still paying a lease on a hyundai elantra to be honest.,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a family car sorry,1,neg::no i'm still paying a lease on a {veh},test
+let me think no i'm still paying a lease on a toyota corolla,1,neg::no i'm still paying a lease on a {veh},test
+hmm no i'm still paying a lease on a honda civic,1,neg::no i'm still paying a lease on a {veh},test
+Hmm no i'm still paying a lease on a jeep thanks.,1,neg::no i'm still paying a lease on a {veh},test
+okay no i'm still paying a lease on a minivan,1,neg::no i'm still paying a lease on a {veh},test
+Um no i'm still paying a lease on a pickup truck.,1,neg::no i'm still paying a lease on a {veh},test
+um no i'm still paying a lease on a ford f150 thanks,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a van right now,1,neg::no i'm still paying a lease on a {veh},test
+No i'm still paying a lease on a suv.,1,neg::no i'm still paying a lease on a {veh},test
+yeah no i'm still paying a lease on a bmw,1,neg::no i'm still paying a lease on a {veh},test
+Okay no i'm still paying a lease on a chevy silverado.,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a nissan sunny i guess,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a chevy silverado sorry,1,neg::no i'm still paying a lease on a {veh},test
+no i'm still paying a lease on a small car right now,1,neg::no i'm still paying a lease on a {veh},test
+i mean no i'm still paying a lease on a hyundai elantra i guess,1,neg::no i'm still paying a lease on a {veh},test
+well sorry what was the question right now,2,ood-train::clarify::sorry what was the question,test
+sorry what was the question please,2,ood-train::clarify::sorry what was the question,test
+Sorry what was the question.,2,ood-train::clarify::sorry what was the question,test
+let me think sorry what was the question you know,2,ood-train::clarify::sorry what was the question,test
+actually sorry what was the question,2,ood-train::clarify::sorry what was the question,test
+Hmm sorry what was the question thanks!,2,ood-train::clarify::sorry what was the question,test
+uh can you repeat that as of now,2,ood-train::clarify::can you repeat that,test
+can you repeat that please,2,ood-train::clarify::can you repeat that,test
+i mean can you repeat that to be honest,2,ood-train::clarify::can you repeat that,test
+let me think can you repeat that thanks,2,ood-train::clarify::can you repeat that,test
+Um can you repeat that to be honest,2,ood-train::clarify::can you repeat that,test
+actually can you repeat that i guess,2,ood-train::clarify::can you repeat that,test
+is this about insurance to be honest,2,ood-train::clarify::is this about insurance,test
+Is this about insurance as of now!,2,ood-train::clarify::is this about insurance,test
+okay is this about insurance you know,2,ood-train::clarify::is this about insurance,test
+let me think is this about insurance,2,ood-train::clarify::is this about insurance,test
+let me think is this about insurance to be honest,2,ood-train::clarify::is this about insurance,test
+"Um is this about insurance, sorry.",2,ood-train::clarify::is this about insurance,test
+Is a harley a vehicle!,2,ood-train::clarify::is a {bike} a vehicle,test
+actually is a dirt bike a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+uh is a vespa a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+let me think is a motorbike a vehicle right now,2,ood-train::clarify::is a {bike} a vehicle,test
+Is a vespa a vehicle sorry.,2,ood-train::clarify::is a {bike} a vehicle,test
+oh is a harley a vehicle please,2,ood-train::clarify::is a {bike} a vehicle,test
+well is a scooter a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+um is a motorcycle a vehicle to be honest,2,ood-train::clarify::is a {bike} a vehicle,test
+Okay is a motorcycle a vehicle i guess?,2,ood-train::clarify::is a {bike} a vehicle,test
+is a harley a vehicle thanks,2,ood-train::clarify::is a {bike} a vehicle,test
+let me think is a e-bike a vehicle right now,2,ood-train::clarify::is a {bike} a vehicle,test
+okay is a e-bike a vehicle please,2,ood-train::clarify::is a {bike} a vehicle,test
+is a bicycle a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+let me think is a scooter a vehicle thanks,2,ood-train::clarify::is a {bike} a vehicle,test
+So is a bicycle a vehicle you know.,2,ood-train::clarify::is a {bike} a vehicle,test
+so is a bicycle a vehicle right now,2,ood-train::clarify::is a {bike} a vehicle,test
+actually is a bicycle a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+is a motorcycle a vehicle sorry,2,ood-train::clarify::is a {bike} a vehicle,test
+is a bike a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+is a e-bike a vehicle,2,ood-train::clarify::is a {bike} a vehicle,test
+so i'd like to talk to a human you know,2,ood-train::unrelated::i'd like to talk to a human,test
+i'd like to talk to a human sorry,2,ood-train::unrelated::i'd like to talk to a human,test
+i'd like to talk to a human thanks,2,ood-train::unrelated::i'd like to talk to a human,test
+Um i'd like to talk to a human?,2,ood-train::unrelated::i'd like to talk to a human,test
+let me think i'd like to talk to a human sorry,2,ood-train::unrelated::i'd like to talk to a human,test
+oh i'd like to talk to a human as of now,2,ood-train::unrelated::i'd like to talk to a human,test
+give me a second,2,ood-train::unrelated::give me a second,test
+so give me a second thanks,2,ood-train::unrelated::give me a second,test
+hmm give me a second thanks,2,ood-train::unrelated::give me a second,test
+Give me a second right now!,2,ood-train::unrelated::give me a second,test
+I mean give me a second please,2,ood-train::unrelated::give me a second,test
+give me a second you know,2,ood-train::unrelated::give me a second,test
+hmm i'm driving right now can i call you back to be honest,2,ood-train::unrelated::i'm driving right now can i call you back,test
+i'm driving right now can i call you back please,2,ood-train::unrelated::i'm driving right now can i call you back,test
+I'm driving right now can i call you back,2,ood-train::unrelated::i'm driving right now can i call you back,test
+I'm driving right now can i call you back i guess.,2,ood-train::unrelated::i'm driving right now can i call you back,test
+I'm driving right now can i call you back you know!,2,ood-train::unrelated::i'm driving right now can i call you back,test
+I mean i'm driving right now can i call you back to be honest.,2,ood-train::unrelated::i'm driving right now can i call you back,test
+well call me tomorrow thanks,2,ood-train::unrelated::call me tomorrow,test
+actually call me tomorrow,2,ood-train::unrelated::call me tomorrow,test
+call me tomorrow you know,2,ood-train::unrelated::call me tomorrow,test
+call me tomorrow please,2,ood-train::unrelated::call me tomorrow,test
+uh call me tomorrow to be honest,2,ood-train::unrelated::call me tomorrow,test
+okay call me tomorrow,2,ood-train::unrelated::call me tomorrow,test
+actually gas prices are crazy,2,ood-train::vehicle_adjacent::gas prices are crazy,test
+I mean gas prices are crazy as of now.,2,ood-train::vehicle_adjacent::gas prices are crazy,test
+gas prices are crazy to be honest,2,ood-train::vehicle_adjacent::gas prices are crazy,test
+well gas prices are crazy,2,ood-train::vehicle_adjacent::gas prices are crazy,test
+Gas prices are crazy.,2,ood-train::vehicle_adjacent::gas prices are crazy,test
+gas prices are crazy right now,2,ood-train::vehicle_adjacent::gas prices are crazy,test
+let me think do you sell cars i guess,2,ood-train::vehicle_adjacent::do you sell cars,test
+actually do you sell cars please,2,ood-train::vehicle_adjacent::do you sell cars,test
+okay do you sell cars as of now,2,ood-train::vehicle_adjacent::do you sell cars,test
+Actually do you sell cars.,2,ood-train::vehicle_adjacent::do you sell cars,test
+so do you sell cars,2,ood-train::vehicle_adjacent::do you sell cars,test
+actually do you sell cars right now,2,ood-train::vehicle_adjacent::do you sell cars,test
+Okay parking is a nightmare downtown.,2,ood-train::vehicle_adjacent::parking is a nightmare downtown,test
+let me think parking is a nightmare downtown,2,ood-train::vehicle_adjacent::parking is a nightmare downtown,test
+oh parking is a nightmare downtown as of now,2,ood-train::vehicle_adjacent::parking is a nightmare downtown,test
+i mean parking is a nightmare downtown right now,2,ood-train::vehicle_adjacent::parking is a nightmare downtown,test
+Uh parking is a nightmare downtown i guess!,2,ood-train::vehicle_adjacent::parking is a nightmare downtown,test
+so parking is a nightmare downtown,2,ood-train::vehicle_adjacent::parking is a nightmare downtown,test

@@ -1,0 +1,33 @@
+# environments
+venv/
+.venv/
+env/
+# python / tooling caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+*.egg-info/
+
+# large model artifacts at ANY depth (the notebook writes copies under notebooks/)
+**/artifacts/distilbert/
+**/artifacts/distilbert_onnx/
+**/artifacts/tiny_bert/
+**/artifacts/smoke_*/
+*.onnx
+*.pt
+*.safetensors
+
+# notebook-generated duplicates and scratch/stale reports
+notebooks/artifacts/
+notebooks/data/
+notebooks/reports/
+reports/distilbert/
+reports/onnx_try/
+reports/onnx_risk*/
+
+# secrets / personal files
+.env
+*.pdf
+*.docx

@@ -1,0 +1,211 @@
+text,label,group,split
+actually my back hurts since yesterday,2,ood-test::medical::my back hurts since yesterday,test_unseen
+Oh my back hurts since yesterday!,2,ood-test::medical::my back hurts since yesterday,test_unseen
+my back hurts since yesterday thanks,2,ood-test::medical::my back hurts since yesterday,test_unseen
+Okay my back hurts since yesterday,2,ood-test::medical::my back hurts since yesterday,test_unseen
+so my back hurts since yesterday,2,ood-test::medical::my back hurts since yesterday,test_unseen
+Oh my back hurts since yesterday to be honest!,2,ood-test::medical::my back hurts since yesterday,test_unseen
+let me think i need to book a doctor appointment sorry,2,ood-test::medical::i need to book a doctor appointment,test_unseen
+so i need to book a doctor appointment right now,2,ood-test::medical::i need to book a doctor appointment,test_unseen
+i need to book a doctor appointment,2,ood-test::medical::i need to book a doctor appointment,test_unseen
+i need to book a doctor appointment please,2,ood-test::medical::i need to book a doctor appointment,test_unseen
+i need to book a doctor appointment sorry,2,ood-test::medical::i need to book a doctor appointment,test_unseen
+Let me think i need to book a doctor appointment.,2,ood-test::medical::i need to book a doctor appointment,test_unseen
+i have a terrible headache,2,ood-test::medical::i have a terrible headache,test_unseen
+well i have a terrible headache you know,2,ood-test::medical::i have a terrible headache,test_unseen
+Let me think i have a terrible headache!,2,ood-test::medical::i have a terrible headache,test_unseen
+Well i have a terrible headache as of now.,2,ood-test::medical::i have a terrible headache,test_unseen
+Let me think i have a terrible headache to be honest.,2,ood-test::medical::i have a terrible headache,test_unseen
+actually i have a terrible headache i guess,2,ood-test::medical::i have a terrible headache,test_unseen
+um where can i get a flu shot,2,ood-test::medical::where can i get a flu shot,test_unseen
+well where can i get a flu shot,2,ood-test::medical::where can i get a flu shot,test_unseen
+where can i get a flu shot thanks,2,ood-test::medical::where can i get a flu shot,test_unseen
+uh where can i get a flu shot as of now,2,ood-test::medical::where can i get a flu shot,test_unseen
+actually where can i get a flu shot you know,2,ood-test::medical::where can i get a flu shot,test_unseen
+where can i get a flu shot please,2,ood-test::medical::where can i get a flu shot,test_unseen
+Okay i ran out of my medication,2,ood-test::medical::i ran out of my medication,test_unseen
+I ran out of my medication to be honest?,2,ood-test::medical::i ran out of my medication,test_unseen
+I ran out of my medication thanks.,2,ood-test::medical::i ran out of my medication,test_unseen
+Hmm i ran out of my medication as of now.,2,ood-test::medical::i ran out of my medication,test_unseen
+hmm i ran out of my medication i guess,2,ood-test::medical::i ran out of my medication,test_unseen
+I ran out of my medication,2,ood-test::medical::i ran out of my medication,test_unseen
+actually the pharmacy is closed as of now,2,ood-test::medical::the pharmacy is closed,test_unseen
+Let me think the pharmacy is closed please.,2,ood-test::medical::the pharmacy is closed,test_unseen
+oh the pharmacy is closed to be honest,2,ood-test::medical::the pharmacy is closed,test_unseen
+uh the pharmacy is closed please,2,ood-test::medical::the pharmacy is closed,test_unseen
+the pharmacy is closed sorry,2,ood-test::medical::the pharmacy is closed,test_unseen
+hmm the pharmacy is closed,2,ood-test::medical::the pharmacy is closed,test_unseen
+I mean my internet is not working.,2,ood-test::tech_support::my internet is not working,test_unseen
+let me think my internet is not working i guess,2,ood-test::tech_support::my internet is not working,test_unseen
+actually my internet is not working thanks,2,ood-test::tech_support::my internet is not working,test_unseen
+Okay my internet is not working!,2,ood-test::tech_support::my internet is not working,test_unseen
+my internet is not working please,2,ood-test::tech_support::my internet is not working,test_unseen
+Actually my internet is not working?,2,ood-test::tech_support::my internet is not working,test_unseen
+actually the wifi keeps disconnecting please,2,ood-test::tech_support::the wifi keeps disconnecting,test_unseen
+the wifi keeps disconnecting,2,ood-test::tech_support::the wifi keeps disconnecting,test_unseen
+The wifi keeps disconnecting right now?,2,ood-test::tech_support::the wifi keeps disconnecting,test_unseen
+actually the wifi keeps disconnecting sorry,2,ood-test::tech_support::the wifi keeps disconnecting,test_unseen
+The wifi keeps disconnecting please,2,ood-test::tech_support::the wifi keeps disconnecting,test_unseen
+actually the wifi keeps disconnecting,2,ood-test::tech_support::the wifi keeps disconnecting,test_unseen
+Uh i forgot my password to be honest,2,ood-test::tech_support::i forgot my password,test_unseen
+Hmm i forgot my password you know.,2,ood-test::tech_support::i forgot my password,test_unseen
+i forgot my password as of now,2,ood-test::tech_support::i forgot my password,test_unseen
+well i forgot my password sorry,2,ood-test::tech_support::i forgot my password,test_unseen
+i forgot my password,2,ood-test::tech_support::i forgot my password,test_unseen
+I forgot my password right now.,2,ood-test::tech_support::i forgot my password,test_unseen
+let me think the app keeps crashing,2,ood-test::tech_support::the app keeps crashing,test_unseen
+The app keeps crashing to be honest?,2,ood-test::tech_support::the app keeps crashing,test_unseen
+hmm the app keeps crashing,2,ood-test::tech_support::the app keeps crashing,test_unseen
+hmm the app keeps crashing right now,2,ood-test::tech_support::the app keeps crashing,test_unseen
+i mean the app keeps crashing to be honest,2,ood-test::tech_support::the app keeps crashing,test_unseen
+The app keeps crashing you know!,2,ood-test::tech_support::the app keeps crashing,test_unseen
+i mean my screen is broken i guess,2,ood-test::tech_support::my screen is broken,test_unseen
+I mean my screen is broken right now.,2,ood-test::tech_support::my screen is broken,test_unseen
+oh my screen is broken right now,2,ood-test::tech_support::my screen is broken,test_unseen
+my screen is broken,2,ood-test::tech_support::my screen is broken,test_unseen
+um my screen is broken to be honest,2,ood-test::tech_support::my screen is broken,test_unseen
+uh my screen is broken i guess,2,ood-test::tech_support::my screen is broken,test_unseen
+Oh how do i reset my router right now?,2,ood-test::tech_support::how do i reset my router,test_unseen
+how do i reset my router,2,ood-test::tech_support::how do i reset my router,test_unseen
+How do i reset my router to be honest.,2,ood-test::tech_support::how do i reset my router,test_unseen
+actually how do i reset my router,2,ood-test::tech_support::how do i reset my router,test_unseen
+i mean how do i reset my router,2,ood-test::tech_support::how do i reset my router,test_unseen
+How do i reset my router thanks?,2,ood-test::tech_support::how do i reset my router,test_unseen
+actually bonjour comment allez vous as of now,2,ood-test::other_language::bonjour comment allez vous,test_unseen
+Bonjour comment allez vous to be honest.,2,ood-test::other_language::bonjour comment allez vous,test_unseen
+bonjour comment allez vous,2,ood-test::other_language::bonjour comment allez vous,test_unseen
+Let me think bonjour comment allez vous thanks!,2,ood-test::other_language::bonjour comment allez vous,test_unseen
+so bonjour comment allez vous,2,ood-test::other_language::bonjour comment allez vous,test_unseen
+bonjour comment allez vous you know,2,ood-test::other_language::bonjour comment allez vous,test_unseen
+Oh gracias por llamar as of now,2,ood-test::other_language::gracias por llamar,test_unseen
+Oh gracias por llamar i guess?,2,ood-test::other_language::gracias por llamar,test_unseen
+gracias por llamar,2,ood-test::other_language::gracias por llamar,test_unseen
+"Okay gracias por llamar, sorry",2,ood-test::other_language::gracias por llamar,test_unseen
+"Well gracias por llamar, sorry.",2,ood-test::other_language::gracias por llamar,test_unseen
+uh gracias por llamar you know,2,ood-test::other_language::gracias por llamar,test_unseen
+hmm aap kaun bol rahe hain,2,ood-test::other_language::aap kaun bol rahe hain,test_unseen
+so aap kaun bol rahe hain you know,2,ood-test::other_language::aap kaun bol rahe hain,test_unseen
+So aap kaun bol rahe hain i guess,2,ood-test::other_language::aap kaun bol rahe hain,test_unseen
+aap kaun bol rahe hain i guess,2,ood-test::other_language::aap kaun bol rahe hain,test_unseen
+so aap kaun bol rahe hain right now,2,ood-test::other_language::aap kaun bol rahe hain,test_unseen
+so aap kaun bol rahe hain to be honest,2,ood-test::other_language::aap kaun bol rahe hain,test_unseen
+I mean kya haal hai!,2,ood-test::other_language::kya haal hai,test_unseen
+kya haal hai please,2,ood-test::other_language::kya haal hai,test_unseen
+kya haal hai sorry,2,ood-test::other_language::kya haal hai,test_unseen
+oh kya haal hai right now,2,ood-test::other_language::kya haal hai,test_unseen
+okay kya haal hai,2,ood-test::other_language::kya haal hai,test_unseen
+well kya haal hai sorry,2,ood-test::other_language::kya haal hai,test_unseen
+um danke schon,2,ood-test::other_language::danke schon,test_unseen
+actually danke schon right now,2,ood-test::other_language::danke schon,test_unseen
+So danke schon right now.,2,ood-test::other_language::danke schon,test_unseen
+let me think danke schon i guess,2,ood-test::other_language::danke schon,test_unseen
+okay danke schon,2,ood-test::other_language::danke schon,test_unseen
+well danke schon,2,ood-test::other_language::danke schon,test_unseen
+mujhe samajh nahi aaya,2,ood-test::other_language::mujhe samajh nahi aaya,test_unseen
+uh mujhe samajh nahi aaya sorry,2,ood-test::other_language::mujhe samajh nahi aaya,test_unseen
+Um mujhe samajh nahi aaya as of now.,2,ood-test::other_language::mujhe samajh nahi aaya,test_unseen
+so mujhe samajh nahi aaya you know,2,ood-test::other_language::mujhe samajh nahi aaya,test_unseen
+um mujhe samajh nahi aaya to be honest,2,ood-test::other_language::mujhe samajh nahi aaya,test_unseen
+mujhe samajh nahi aaya please,2,ood-test::other_language::mujhe samajh nahi aaya,test_unseen
+ciao come stai i guess,2,ood-test::other_language::ciao come stai,test_unseen
+ciao come stai to be honest,2,ood-test::other_language::ciao come stai,test_unseen
+Let me think ciao come stai as of now!,2,ood-test::other_language::ciao come stai,test_unseen
+i mean ciao come stai please,2,ood-test::other_language::ciao come stai,test_unseen
+Ciao come stai right now!,2,ood-test::other_language::ciao come stai,test_unseen
+well ciao come stai sorry,2,ood-test::other_language::ciao come stai,test_unseen
+well kitne baje hain thanks,2,ood-test::other_language::kitne baje hain,test_unseen
+okay kitne baje hain,2,ood-test::other_language::kitne baje hain,test_unseen
+actually kitne baje hain,2,ood-test::other_language::kitne baje hain,test_unseen
+okay kitne baje hain to be honest,2,ood-test::other_language::kitne baje hain,test_unseen
+actually kitne baje hain right now,2,ood-test::other_language::kitne baje hain,test_unseen
+Kitne baje hain?,2,ood-test::other_language::kitne baje hain,test_unseen
+Well how do i renew my driving license.,2,ood-test::vehicle_adjacent_unseen::how do i renew my driving license,test_unseen
+Let me think how do i renew my driving license you know,2,ood-test::vehicle_adjacent_unseen::how do i renew my driving license,test_unseen
+oh how do i renew my driving license,2,ood-test::vehicle_adjacent_unseen::how do i renew my driving license,test_unseen
+i mean how do i renew my driving license,2,ood-test::vehicle_adjacent_unseen::how do i renew my driving license,test_unseen
+how do i renew my driving license sorry,2,ood-test::vehicle_adjacent_unseen::how do i renew my driving license,test_unseen
+How do i renew my driving license as of now!,2,ood-test::vehicle_adjacent_unseen::how do i renew my driving license,test_unseen
+okay what's the mileage on electric cars i guess,2,ood-test::vehicle_adjacent_unseen::what's the mileage on electric cars,test_unseen
+hmm what's the mileage on electric cars right now,2,ood-test::vehicle_adjacent_unseen::what's the mileage on electric cars,test_unseen
+uh what's the mileage on electric cars thanks,2,ood-test::vehicle_adjacent_unseen::what's the mileage on electric cars,test_unseen
+okay what's the mileage on electric cars sorry,2,ood-test::vehicle_adjacent_unseen::what's the mileage on electric cars,test_unseen
+what's the mileage on electric cars sorry,2,ood-test::vehicle_adjacent_unseen::what's the mileage on electric cars,test_unseen
+i mean what's the mileage on electric cars right now,2,ood-test::vehicle_adjacent_unseen::what's the mileage on electric cars,test_unseen
+is it safe to ride on the motorway please,2,ood-test::vehicle_adjacent_unseen::is it safe to ride on the motorway,test_unseen
+okay is it safe to ride on the motorway,2,ood-test::vehicle_adjacent_unseen::is it safe to ride on the motorway,test_unseen
+actually is it safe to ride on the motorway i guess,2,ood-test::vehicle_adjacent_unseen::is it safe to ride on the motorway,test_unseen
+Oh is it safe to ride on the motorway to be honest,2,ood-test::vehicle_adjacent_unseen::is it safe to ride on the motorway,test_unseen
+okay is it safe to ride on the motorway you know,2,ood-test::vehicle_adjacent_unseen::is it safe to ride on the motorway,test_unseen
+Oh is it safe to ride on the motorway i guess,2,ood-test::vehicle_adjacent_unseen::is it safe to ride on the motorway,test_unseen
+where can i get my tire fixed you know,2,ood-test::vehicle_adjacent_unseen::where can i get my tire fixed,test_unseen
+where can i get my tire fixed sorry,2,ood-test::vehicle_adjacent_unseen::where can i get my tire fixed,test_unseen
+so where can i get my tire fixed,2,ood-test::vehicle_adjacent_unseen::where can i get my tire fixed,test_unseen
+hmm where can i get my tire fixed to be honest,2,ood-test::vehicle_adjacent_unseen::where can i get my tire fixed,test_unseen
+Where can i get my tire fixed thanks.,2,ood-test::vehicle_adjacent_unseen::where can i get my tire fixed,test_unseen
+Where can i get my tire fixed.,2,ood-test::vehicle_adjacent_unseen::where can i get my tire fixed,test_unseen
+so how much is a taxi to the airport right now,2,ood-test::vehicle_adjacent_unseen::how much is a taxi to the airport,test_unseen
+how much is a taxi to the airport,2,ood-test::vehicle_adjacent_unseen::how much is a taxi to the airport,test_unseen
+actually how much is a taxi to the airport,2,ood-test::vehicle_adjacent_unseen::how much is a taxi to the airport,test_unseen
+how much is a taxi to the airport please,2,ood-test::vehicle_adjacent_unseen::how much is a taxi to the airport,test_unseen
+Actually how much is a taxi to the airport to be honest?,2,ood-test::vehicle_adjacent_unseen::how much is a taxi to the airport,test_unseen
+oh how much is a taxi to the airport right now,2,ood-test::vehicle_adjacent_unseen::how much is a taxi to the airport,test_unseen
+when does the next train leave,2,ood-test::vehicle_adjacent_unseen::when does the next train leave,test_unseen
+Actually when does the next train leave?,2,ood-test::vehicle_adjacent_unseen::when does the next train leave,test_unseen
+when does the next train leave to be honest,2,ood-test::vehicle_adjacent_unseen::when does the next train leave,test_unseen
+well when does the next train leave as of now,2,ood-test::vehicle_adjacent_unseen::when does the next train leave,test_unseen
+when does the next train leave right now,2,ood-test::vehicle_adjacent_unseen::when does the next train leave,test_unseen
+when does the next train leave i guess,2,ood-test::vehicle_adjacent_unseen::when does the next train leave,test_unseen
+Um my flight was delayed again i guess.,2,ood-test::vehicle_adjacent_unseen::my flight was delayed again,test_unseen
+hmm my flight was delayed again,2,ood-test::vehicle_adjacent_unseen::my flight was delayed again,test_unseen
+hmm my flight was delayed again to be honest,2,ood-test::vehicle_adjacent_unseen::my flight was delayed again,test_unseen
+Let me think my flight was delayed again?,2,ood-test::vehicle_adjacent_unseen::my flight was delayed again,test_unseen
+so my flight was delayed again,2,ood-test::vehicle_adjacent_unseen::my flight was delayed again,test_unseen
+i mean my flight was delayed again sorry,2,ood-test::vehicle_adjacent_unseen::my flight was delayed again,test_unseen
+which airline do you recommend i guess,2,ood-test::vehicle_adjacent_unseen::which airline do you recommend,test_unseen
+uh which airline do you recommend right now,2,ood-test::vehicle_adjacent_unseen::which airline do you recommend,test_unseen
+okay which airline do you recommend sorry,2,ood-test::vehicle_adjacent_unseen::which airline do you recommend,test_unseen
+hmm which airline do you recommend,2,ood-test::vehicle_adjacent_unseen::which airline do you recommend,test_unseen
+let me think which airline do you recommend please,2,ood-test::vehicle_adjacent_unseen::which airline do you recommend,test_unseen
+uh which airline do you recommend thanks,2,ood-test::vehicle_adjacent_unseen::which airline do you recommend,test_unseen
+sorry could you rephrase the question,2,ood-test::clarify_unseen::sorry could you rephrase the question,test_unseen
+let me think sorry could you rephrase the question,2,ood-test::clarify_unseen::sorry could you rephrase the question,test_unseen
+i mean sorry could you rephrase the question to be honest,2,ood-test::clarify_unseen::sorry could you rephrase the question,test_unseen
+well sorry could you rephrase the question,2,ood-test::clarify_unseen::sorry could you rephrase the question,test_unseen
+oh sorry could you rephrase the question please,2,ood-test::clarify_unseen::sorry could you rephrase the question,test_unseen
+Sorry could you rephrase the question sorry.,2,ood-test::clarify_unseen::sorry could you rephrase the question,test_unseen
+well i'm not sure what you're asking right now,2,ood-test::clarify_unseen::i'm not sure what you're asking,test_unseen
+let me think i'm not sure what you're asking to be honest,2,ood-test::clarify_unseen::i'm not sure what you're asking,test_unseen
+Hmm i'm not sure what you're asking.,2,ood-test::clarify_unseen::i'm not sure what you're asking,test_unseen
+okay i'm not sure what you're asking sorry,2,ood-test::clarify_unseen::i'm not sure what you're asking,test_unseen
+I'm not sure what you're asking please,2,ood-test::clarify_unseen::i'm not sure what you're asking,test_unseen
+hmm i'm not sure what you're asking to be honest,2,ood-test::clarify_unseen::i'm not sure what you're asking,test_unseen
+actually are you a robot i guess,2,ood-test::clarify_unseen::are you a robot,test_unseen
+oh are you a robot please,2,ood-test::clarify_unseen::are you a robot,test_unseen
+Are you a robot?,2,ood-test::clarify_unseen::are you a robot,test_unseen
+Let me think are you a robot.,2,ood-test::clarify_unseen::are you a robot,test_unseen
+are you a robot i guess,2,ood-test::clarify_unseen::are you a robot,test_unseen
+hmm are you a robot to be honest,2,ood-test::clarify_unseen::are you a robot,test_unseen
+hmm is this being recorded sorry,2,ood-test::clarify_unseen::is this being recorded,test_unseen
+hmm is this being recorded right now,2,ood-test::clarify_unseen::is this being recorded,test_unseen
+Well is this being recorded?,2,ood-test::clarify_unseen::is this being recorded,test_unseen
+I mean is this being recorded i guess?,2,ood-test::clarify_unseen::is this being recorded,test_unseen
+um is this being recorded,2,ood-test::clarify_unseen::is this being recorded,test_unseen
+i mean is this being recorded as of now,2,ood-test::clarify_unseen::is this being recorded,test_unseen
+um can you explain what you need to be honest,2,ood-test::clarify_unseen::can you explain what you need,test_unseen
+So can you explain what you need you know.,2,ood-test::clarify_unseen::can you explain what you need,test_unseen
+Can you explain what you need you know!,2,ood-test::clarify_unseen::can you explain what you need,test_unseen
+Okay can you explain what you need as of now!,2,ood-test::clarify_unseen::can you explain what you need,test_unseen
+actually can you explain what you need,2,ood-test::clarify_unseen::can you explain what you need,test_unseen
+okay can you explain what you need i guess,2,ood-test::clarify_unseen::can you explain what you need,test_unseen
+I don't understand the question as of now.,2,ood-test::clarify_unseen::i don't understand the question,test_unseen
+okay i don't understand the question,2,ood-test::clarify_unseen::i don't understand the question,test_unseen
+i don't understand the question,2,ood-test::clarify_unseen::i don't understand the question,test_unseen
+so i don't understand the question,2,ood-test::clarify_unseen::i don't understand the question,test_unseen
+so i don't understand the question thanks,2,ood-test::clarify_unseen::i don't understand the question,test_unseen
+let me think i don't understand the question,2,ood-test::clarify_unseen::i don't understand the question,test_unseen
+uh what is this for exactly,2,ood-test::clarify_unseen::what is this for exactly,test_unseen
+so what is this for exactly right now,2,ood-test::clarify_unseen::what is this for exactly,test_unseen
+um what is this for exactly thanks,2,ood-test::clarify_unseen::what is this for exactly,test_unseen
+well what is this for exactly,2,ood-test::clarify_unseen::what is this for exactly,test_unseen
+let me think what is this for exactly please,2,ood-test::clarify_unseen::what is this for exactly,test_unseen
+um what is this for exactly sorry,2,ood-test::clarify_unseen::what is this for exactly,test_unseen
